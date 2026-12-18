@@ -38,7 +38,7 @@ The mod increases structure repair times by 1-4x based on mech tonnage. This ens
 
 ### Installation
 
-Download the [latest release](https://github.com/AkiraBrahe/ArmorRepair/releases/latest) of the mod and unpack it into your `Battletech\Mods` folder after installing BattleTech Extended Tactics.
+Download the [latest release](https://github.com/Kierkes/ArmorRepair/releases/latest) and unpack it into your `BattleTech\Mods` folder.
 
 > [!IMPORTANT]
 > Advanced MechLab integrates and expands on Armor Repair, making it incompatible.
